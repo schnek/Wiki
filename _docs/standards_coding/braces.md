@@ -7,7 +7,7 @@ position: 5
 
 # Coding standards
 
-More information about the coding standard ![Link to Github](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines.html)
+More information about the coding standard [Link to Github](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines.html)
 {: .info }
 
 # Braces
