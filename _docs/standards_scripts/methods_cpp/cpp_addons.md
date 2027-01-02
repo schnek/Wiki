@@ -1,6 +1,8 @@
 ---
 title: C++ Script Addons
+type: standards_cpp
 layout: single_markdown
+position: 2
 ---
 
 # C++ Script Addons

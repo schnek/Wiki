@@ -1,6 +1,8 @@
 ---
 title: Understanding Code
+type: standards_cpp
 layout: single_markdown
+position: 1
 ---
 
 # Understanding Code
