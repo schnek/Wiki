@@ -228,7 +228,7 @@ quit
 
 ### World Database
 
-AscEmu supports only ![github.svg](/Wiki/images/mark-github.svg) [OneDB](https://github.com/AscEmu/OneDB/) world database which is maintained by AscEmu team. OneDB as the name suggests, has all versions packed into a single database.
+AscEmu supports only ![OneDB](https://github.com/AscEmu/OneDB/) world database which is maintained by AscEmu team. OneDB as the name suggests, has all versions packed into a single database.
 {: .info }
 
 First, switch back to your installer folder and use git to clone the OneDB repository.
@@ -338,7 +338,7 @@ How each client version finds the server, from realmlist.wtf to the launchers of
 {: .info }
 
 That's it! You should now have a fully functioning copy of AscEmu.<br />
-When you first time run the binaries your databases are automatically populated and updated to latest version. This process is fully automated. You can read about it ![github.svg](/Wiki/images/mark-github.svg) [more here](/Wiki/database/auto_update/).
+When you first time run the binaries your databases are automatically populated and updated to latest version. This process is fully automated. You can read about it ![more here](/Wiki/database/auto_update/).
 
 Applying especially world database or some large updates can take some time.
 {: .info }
