@@ -2,7 +2,7 @@
 title: Lua
 type: standards_lua
 layout: single_markdown
-position: 1
+position: 2
 ---
 
 # Information About ALE (AscEmu LuaEngine)

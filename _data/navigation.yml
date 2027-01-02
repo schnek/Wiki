@@ -47,9 +47,11 @@
     - title: LogonComm
       href: /Wiki/docs/docs_core/logoncomm
 - title: Scripts Docs
-  description: Lua scripting methods and script development standards.
+  description: C++ and Lua scripting guides and script development standards.
   icon: file-code
   children:
+    - title: C++ Scripts
+      href: /Wiki/docs/standards_scripts/standards_cpp
     - title: Lua Methods
       href: /Wiki/docs/standards_scripts/standards_lua
 - title: History
